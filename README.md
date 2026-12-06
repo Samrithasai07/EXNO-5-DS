@@ -126,6 +126,15 @@ ax.set_title('Box Plot')
 # SUMMARY 
 
 
+1. This experiment focuses on performing Data Visualization using the Matplotlib Python library.
+2. First, the required libraries such as Pandas, NumPy, Seaborn and Matplotlib are imported.
+3. The given dataset is loaded and analyzed to understand the patterns in the data.
+4. Different visualization techniques such as Line Plot, Scatter Plot, Pie Chart and Bar Chart are implemented.
+5. Histogram and Box Plot are also used to display data distribution and identify outliers.
+6. These graphs help to understand the data easily through visual representation.
+7. Different labels, titles, colours and legends are added to make the graphs more understandable.
+8. Finally, all the data visualization techniques are successfully implemented using Matplotlib.
+
 
 # Result:
 Thus, all the data visualization techniques of matplotlib has been implemented.
